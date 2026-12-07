@@ -8,7 +8,7 @@ sets that domain; jmb275.github.io/personal/ redirects there).
 - The repo is public. Private pages are committed **only** in encrypted form, made with
   [StatiCrypt](https://github.com/robinmoisson/staticrypt). The unencrypted HTML is built outside
   this repo and is never committed, not even temporarily: git history is public too.
-- Passwords never go in this repo, in commit messages, or in any file in Dropbox.
+- Passwords never go in this repo or in commit messages. They are kept in Justin's private notes.
 - Every page carries `<meta name="robots" content="noindex, nofollow">` in its outer (unencrypted)
   page. That keeps it out of search engines; it does not hide it from anyone with the link.
 
