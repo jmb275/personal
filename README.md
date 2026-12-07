@@ -1,7 +1,7 @@
 # Bradley family pages
 
-Personal site, served by GitHub Pages at https://jmb275.github.io/personal/ (a custom domain,
-personal.justinmbradley.com, is planned for later).
+Personal site, served by GitHub Pages at https://personal.justinmbradley.com/ (the `CNAME` file
+sets that domain; jmb275.github.io/personal/ redirects there).
 
 ## Rules for anything published here
 
